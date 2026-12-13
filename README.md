@@ -4,7 +4,6 @@
 
 SHAP is widely used to explain individual predictions. But if a tiny, meaningless nudge to the input reshuffles the explanation, that explanation isn't reliable. This project defines the **Explanation Stability Score (ESS)** to measure that drift, compares it across three model families, and tests whether unstable explanations flag predictions that are more likely to be wrong.
 
-*Hari Samhita Pasupuleti · Explainable AI course project, VIT Chennai*
 
 ## Method
 
