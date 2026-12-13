@@ -1,0 +1,53 @@
+{
+  "n_rows": 48842,
+  "n_features": 97,
+  "n_test": 9769,
+  "ess_points": 100,
+  "seed": 0,
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.8541304125294298,
+      "auc": 0.9098487117641184,
+      "ess_median": 0.05911050566200543,
+      "ess_iqr": [
+        0.055931005657034245,
+        0.06376849485828717
+      ],
+      "spearman_ess_vs_pred_variance": 0.08289228922892287,
+      "p_value": 0.4122653474766039
+    },
+    "Random Forest": {
+      "accuracy": 0.8590439144231754,
+      "auc": 0.9094689001109948,
+      "ess_median": 0.0043325140299038545,
+      "ess_iqr": [
+        0.0027025708249767857,
+        0.007087713525166299
+      ],
+      "spearman_ess_vs_pred_variance": 0.8568972215008527,
+      "p_value": 5.8626381029089026e-30
+    },
+    "XGBoost": {
+      "accuracy": 0.8781860988842256,
+      "auc": 0.9313773179166587,
+      "ess_median": 0.09048846827708373,
+      "ess_iqr": [
+        0.06374357682902665,
+        0.13842850337115628
+      ],
+      "spearman_ess_vs_pred_variance": 0.884044404440444,
+      "p_value": 3.866327666344036e-34
+    }
+  },
+  "xgb_reliability": {
+    "n_errors": 11,
+    "mean_reliability_correct": 0.8318589021572576,
+    "mean_reliability_wrong": 0.7928852941710539,
+    "spearman_reliability_vs_error": -0.20095444746108182,
+    "p_reliability": 0.044986572900265816,
+    "spearman_confidence_vs_error": -0.33381689206344994,
+    "p_confidence": 0.0006885245606927625,
+    "spearman_ess_vs_distance_from_0.5": -0.6690429042904291,
+    "mannwhitney_p_reliability_correct_vs_wrong": 0.046156063122182976
+  }
+}
