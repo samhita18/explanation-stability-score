@@ -1,9 +1,10 @@
 # Explanation Stability Score (ESS)
 
+[![tests](https://github.com/samhita18/explanation-stability-score/actions/workflows/tests.yml/badge.svg)](https://github.com/samhita18/explanation-stability-score/actions/workflows/tests.yml)
+
 **Can you trust a model's explanation if it changes when the input barely changes?**
 
 SHAP is widely used to explain individual predictions. But if a tiny, meaningless nudge to the input reshuffles the explanation, that explanation isn't reliable. This project defines the **Explanation Stability Score (ESS)** to measure that drift, compares it across three model families, and tests whether unstable explanations flag predictions that are more likely to be wrong.
-
 
 ## Method
 
@@ -41,6 +42,7 @@ ESS was computed on 100 test points per model with a fixed seed (`results/report
 ```
 ESS.ipynb          original analysis notebook
 ess.py             the same pipeline as a script, with fixed seeds and summary statistics
+tests/             checks of the score and of the table above
 results/           roc.png, ess_by_model.png, xgb_reliability.png, report.json
 ```
 
@@ -50,6 +52,7 @@ results/           roc.png, ess_by_model.png, xgb_reliability.png, report.json
 pip install -r requirements.txt
 python ess.py                  # fetches the Adult dataset from OpenML
 python ess.py --n 500          # score more test points
+pip install pytest && python -m pytest -q
 ```
 
 ## Stack
